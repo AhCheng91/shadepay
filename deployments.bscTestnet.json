@@ -1,0 +1,24 @@
+{
+  "chainId": 97,
+  "network": "bscTestnet",
+  "contract": "ShadePay",
+  "address": "0x6e6399339048733581c87ee6c32767731e21b4d8",
+  "deployer": "0x99D5B26eDecdC3554065C116430F349eeeCd052e",
+  "transactionHash": "0xb7687d4dd8a76297ecfdede83a654de2c8c5f87e53979e226ab012ebb69e9e89",
+  "blockNumber": 149250502,
+  "gasUsed": "1787672",
+  "effectiveGasPrice": "100000000",
+  "status": "success",
+  "deployedAt": "2026-12-18T19:36:29.860Z",
+  "constructorArgs": {
+    "confidentialToken": "0xbD875FBC6048461f703691793049Da082CeF9e78"
+  },
+  "externalContracts": {
+    "cUSDCMock": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+    "USDCMock": "0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC",
+    "wrappersRegistry": "0x84c5B9669b1BA109D31096c64AFEF1473Ac4Db43"
+  },
+  "deployerBalanceAfter": "0.0684494345",
+  "compiler": "solc 0.8.24 (evmVersion cancun, optimizer runs 200)",
+  "explorer": "https://testnet.bscscan.com/address/0x6e6399339048733581c87ee6c32767731e21b4d8"
+}

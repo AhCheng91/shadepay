@@ -1,0 +1,198 @@
+{
+  "chainId": 97,
+  "network": "bscTestnet",
+  "shadepay": "0x6e6399339048733581c87ee6c32767731e21b4d8",
+  "cUSDCMock": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+  "USDCMock": "0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC",
+  "period": "202701",
+  "startedAt": "2026-12-18T19:45:19.448Z",
+  "accounts": {
+    "employer": "0x99D5B26eDecdC3554065C116430F349eeeCd052e",
+    "alice": "0xd5A6CacA69aEC928E2A61f7c8e2F67c39A32503D",
+    "bob": "0xaD0c3C1005AD97109CDa3c58Ed8a98124f76bc10",
+    "auditor": "0x392D5F4B3E162984e187db3dF8D766FA809d17b8"
+  },
+  "transactions": [
+    {
+      "label": "USDCMock.mint(employer, 10,000)",
+      "hash": "0x97d609eb3588c154b917002792f8a52960565e83ec645ce3698dcf732e9314f0",
+      "blockNumber": 149251706,
+      "status": "success",
+      "gasUsed": "52587"
+    },
+    {
+      "label": "USDCMock.approve(cUSDCMock, 10,000)",
+      "hash": "0xd368f1f984ade7af8ecb81193402d525b600217449050bfa99ee5719e19d264c",
+      "blockNumber": 149251714,
+      "status": "success",
+      "gasUsed": "46904"
+    },
+    {
+      "label": "cUSDCMock.wrap(employer, 10,000)",
+      "hash": "0x6b06f550cb4de5e3c6641273e916429b852c1e40fb0b0714442cfb5bcaf49b65",
+      "blockNumber": 149251721,
+      "status": "success",
+      "gasUsed": "349572"
+    },
+    {
+      "label": "cUSDCMock.setOperator(ShadePay, +30d)",
+      "hash": "0xfc3d24c6ff35c40577827d699af7159b85cb8c5bc7c19b7d06cf111a298ac8b1",
+      "blockNumber": 149251739,
+      "status": "success",
+      "gasUsed": "34110"
+    },
+    {
+      "label": "ShadePay.fundPayroll(202701, enc 5,000 cUSDC)",
+      "hash": "0x5fa802dffdc9f38884cee471de9a2b5649be1622a05c24daf6e747b74d03c8d8",
+      "blockNumber": 149251867,
+      "status": "success",
+      "gasUsed": "612352"
+    },
+    {
+      "label": "ShadePay.setSalary(202701, alice, enc 3,000 cUSDC)",
+      "hash": "0x8a824a292ef2952bf3507e50738d243e9029978a54c679726b1db28c42f387cd",
+      "blockNumber": 149251902,
+      "status": "success",
+      "gasUsed": "548526"
+    },
+    {
+      "label": "ShadePay.setSalary(202701, bob, enc 1,500 cUSDC)",
+      "hash": "0x4e52d5b53531c354fc391f763644c677b7eb75e95ee54fd48aede044986750ec",
+      "blockNumber": 149251970,
+      "status": "success",
+      "gasUsed": "488962"
+    },
+    {
+      "label": "ShadePay.claimSalary(202701) by alice",
+      "hash": "0x3d33f174c009ea05cb3844dc724c10cc02c0bcc8e36392f140ce52114bb43284",
+      "blockNumber": 149252052,
+      "status": "success",
+      "gasUsed": "505441"
+    },
+    {
+      "label": "ShadePay.paySalary(202701, bob) by employer",
+      "hash": "0xe1be4cbbd2f64ce72aaf9e0dc642d45adc8b0785f4af86c5eaba8b20ef699032",
+      "blockNumber": 149252071,
+      "status": "success",
+      "gasUsed": "480657"
+    },
+    {
+      "label": "ShadePay.proveIncomeAtLeast(202701, gte_2500)",
+      "hash": "0x38700034702a91cdbaff1e9ba97e77e542eb2b9c3c31d8bd9e815606dd791521",
+      "blockNumber": 149252376,
+      "status": "success",
+      "gasUsed": "257661"
+    },
+    {
+      "label": "ShadePay.finalizeProof(3, true)",
+      "hash": "0xa9bfd805c5db6f8956a1f47e6f9a006364873aaabb3ef256eab9161076d95df2",
+      "blockNumber": 149252424,
+      "status": "success",
+      "gasUsed": "373367"
+    },
+    {
+      "label": "ShadePay.proveIncomeAtLeast(202701, gte_4000)",
+      "hash": "0x185fb273f176a6573ec71731e4069f27e99f4e93b6c8c8539d54a7a0e5eedcf8",
+      "blockNumber": 149252432,
+      "status": "success",
+      "gasUsed": "257661"
+    },
+    {
+      "label": "ShadePay.finalizeProof(4, false)",
+      "hash": "0x4a3b3a05fb3eec5ab5996e338188e3c3d097f0a4c41627b713499fce1fbaefd4",
+      "blockNumber": 149252472,
+      "status": "success",
+      "gasUsed": "373355"
+    },
+    {
+      "label": "ShadePay.grantAuditorAccess(202701, auditor)",
+      "hash": "0x6b65720d8754b1678302bf4e797c3f8a2898edbc5c2ee40ec3a6fcfd544c0080",
+      "blockNumber": 149252496,
+      "status": "success",
+      "gasUsed": "150375"
+    }
+  ],
+  "checks": {
+    "decryptions": {
+      "aliceSalaryByAlice": "3000000000",
+      "bobSalaryByBob": "1500000000",
+      "employerPeriodTotal": "4500000000",
+      "employerPeriodFunded": "5000000000",
+      "employerPeriodPaid": "4500000000",
+      "aliceTokenBalanceBefore": "6000000000",
+      "bobTokenBalanceBefore": "3000000000",
+      "aliceTokenBalance": "9000000000",
+      "bobTokenBalance": "4500000000",
+      "alicePayoutDelta": "3000000000",
+      "bobPayoutDelta": "1500000000"
+    },
+    "bobCannotDecryptAliceSalary": {
+      "rejected": true,
+      "error": "NotEntitledError"
+    },
+    "auditorCannotDecryptAliceSalaryBeforeGrant": {
+      "rejected": true,
+      "error": "NotEntitledError"
+    },
+    "aliceCannotDecryptPeriodTotal": {
+      "rejected": true,
+      "error": "NotEntitledError"
+    },
+    "proofs": [
+      {
+        "proofId": "3",
+        "threshold": "2500000000",
+        "resultHandle": "0x7aa5b3862a6390f743f0086a4f8e02533e43e79958ff00000000000000610000",
+        "publicDecrypted": true,
+        "expected": true,
+        "matched": true,
+        "finalizedOnChain": true,
+        "verifiedOnChain": true,
+        "txHash": "0x38700034702a91cdbaff1e9ba97e77e542eb2b9c3c31d8bd9e815606dd791521"
+      },
+      {
+        "proofId": "4",
+        "threshold": "4000000000",
+        "resultHandle": "0xa5870a493434ce53d302aa8551d02c3102bf74cbdbff00000000000000610000",
+        "publicDecrypted": false,
+        "expected": false,
+        "matched": true,
+        "finalizedOnChain": true,
+        "verifiedOnChain": false,
+        "txHash": "0x185fb273f176a6573ec71731e4069f27e99f4e93b6c8c8539d54a7a0e5eedcf8"
+      }
+    ],
+    "salaryNotPubliclyDecryptable": {
+      "rejected": true,
+      "error": "DecryptionFailedError"
+    },
+    "auditorPeriodTotal": "4500000000",
+    "auditorCannotDecryptAliceSalaryAfterGrant": {
+      "rejected": true,
+      "error": "NotEntitledError"
+    },
+    "isPaidAlice": true,
+    "isPaidBob": true,
+    "periodInfo": {
+      "employeeCount": 2,
+      "locked": true,
+      "auditors": [
+        "0x392D5F4B3E162984e187db3dF8D766FA809d17b8"
+      ]
+    }
+  },
+  "handles": {
+    "salaryAlice": "0x9bde6b23bc09f306b4dfc94b246d8f51673eba56680000000000000000610500",
+    "salaryBob": "0x2a7bddf97b3b8326d285703024cfe3fe962cfdcfb30000000000000000610500",
+    "periodTotal": "0xa00cbbb54a99262336073cfdde59e7e20b1df0293cff00000000000000610500",
+    "periodFunded": "0x9e3014531a17aedc714a49de438c5fc9d9905e1c22ff00000000000000610500",
+    "periodPaid": "0x13cca8b7573ccfabd40679e81677e939ab916605c4ff00000000000000610500"
+  },
+  "balances": {
+    "employerTbnbStart": "0.0577896305",
+    "employerTbnbEnd": "0.0472573295",
+    "aliceTbnbEnd": "0.01063433"
+  },
+  "finishedAt": "2026-12-18T19:51:54.136Z",
+  "allChecksPassed": true
+}

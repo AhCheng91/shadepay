@@ -1,0 +1,11 @@
+node_modules
+artifacts
+cache
+dist
+coverage
+.env
+.env.*
+!.env.example
+ignition/deployments
+*.tsbuildinfo
+deployments.*.local.json
